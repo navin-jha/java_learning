@@ -1,0 +1,60 @@
+// Static ek keyword hai Java me jiska use aise members ke liye hota hai jo 
+// class ke saath belong karte hain, object ke saath nahi.
+// Isse hum bina object banaye access kar sakte hain
+
+// Overloading → “Same name, different parameters”
+// Overriding → “Same name, same parameters, different class (inheritance ke sath)”
+
+// Jab parent class ka reference variable child class ka object ko refer karta hai,
+// aur method call runtime par decide hota hai (ki kaunsa version chalega),
+// to use kehte hain Dynamic Method Dispatch. (ye run time polymorphism hain)
+
+// 1. JDK (Java Development Kit)
+// Ye developer ke liye tool box jaisa hota hai.
+// Isme sab kuch milta hai — code likhne, compile karne aur run karne ke liye.
+// JDK ke andar JRE aur compiler (javac) dono hote hain.
+// 👉 Matlab: agar tu Java code banata hai, to tujhe JDK chahiye.
+
+// ⚙️ 2. JRE (Java Runtime Environment)
+// Ye sirf program chalane ke kaam aata hai.
+// Isme JVM + library files hote hain.
+// Isme compiler nahi hota, matlab tu code likh ya compile nahi kar sakta, bas chala sakta hai.
+// 👉 Matlab: agar tu sirf Java program run karna chahta hai, to JRE kaafi hai.
+
+// 💻 3. JVM (Java Virtual Machine)
+// Ye Java ka engine hai — ye hi actually code chalata hai.
+// JVM tumhare .class (bytecode) file ko machine ke samajhne layak code me badalta hai.
+// Aur isi wajah se Java platform independent hoti hai.
+
+// JDK se program banta hai,
+// JRE se program chalta hai,
+// JVM program ko samjhta aur execute karta hai.
+
+// String[] args ka matlab
+// Ye ek array of strings hai jo command-line se input lene ke kaam aata hai.
+// Yaani jab hum Java program terminal (command prompt) se run karte hain,
+// to hum uske saath kuch extra values (arguments) de sakte hain —
+// wo values args me store hoti hain.
+
+// String[] args ek string array hota hai jo command line arguments ko store karta hai
+// jab program run hota hai."
+
+// Java Code Execution Process:
+// Source Code (.java) → likha gaya code
+// Compiler (javac) → code ko convert karta hai bytecode (.class) me
+// Interpreter (part of JVM) → bytecode ko line-by-line execute karta hai
+
+// start() → thread start karta hai
+// run() → thread ka kaam likha hota hai
+// join() → wait karta hai dusre thread ke khatam hone tak
+// sleep() → thread ko thodi der ke liye sula deta hai
+// interrupt() → thread ko jagata / stop karta hai
+
+// eshse ham sare class file ko ek hi package me rakh sakte hain.
+//.1 hame sare java file me package ka name same rkhana hoga.
+//.2 fir terminal me ye command calana hoga(javac  -d . *.java).
+
+// System.in	Input	Taking input from user (keyboard)
+// System.out	Output	Displaying normal output (console)
+// System.err	Output	Displaying error messages
+
